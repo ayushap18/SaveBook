@@ -2,3 +2,4 @@
 - Update 17189: improved module 24
 - Update 25825: improved module 11
 - Update 11444: improved module 39
+- Update 30755: improved module 44
