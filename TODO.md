@@ -3,3 +3,4 @@
 - [ ] Task 956: optimize function 0
 - [ ] Task 243: optimize function 2
 - [ ] Task 516: optimize function 33
+- [ ] Task 293: optimize function 4
