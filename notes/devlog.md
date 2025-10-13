@@ -21,3 +21,4 @@ Session 801: tested feature 26, result OK
 Session 476: tested feature 1, result OK
 Session 184: tested feature 2, result OK
 Session 867: tested feature 20, result OK
+Session 744: tested feature 14, result OK
