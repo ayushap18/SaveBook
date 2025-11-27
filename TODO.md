@@ -12,3 +12,4 @@
 - [ ] Task 29: optimize function 0
 - [ ] Task 560: optimize function 10
 - [ ] Task 839: optimize function 5
+- [ ] Task 212: optimize function 24
