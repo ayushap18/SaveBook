@@ -25,3 +25,4 @@ Session 744: tested feature 14, result OK
 Session 479: tested feature 22, result OK
 Session 873: tested feature 14, result OK
 Session 37: tested feature 11, result OK
+Session 831: tested feature 14, result OK
