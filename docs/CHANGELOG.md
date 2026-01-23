@@ -17,3 +17,4 @@
 - Update 24776: improved module 6
 - Update 7207: improved module 3
 - Update 28597: improved module 32
+- Update 16970: improved module 12
